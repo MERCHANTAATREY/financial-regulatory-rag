@@ -1,0 +1,79 @@
+{
+  "total_cases": 7,
+  "retrieval_hit_rate_pct": 100.0,
+  "guardrail_and_grounding_accuracy_pct": 85.7,
+  "avg_latency_ms": 2626.5,
+  "detailed_results": [
+    {
+      "question": "What is the rule regarding automatic increase in credit limit in digital lending?",
+      "expected_grounding": true,
+      "actual_grounding": true,
+      "expected_source": "rbi_digital_lending.pdf",
+      "cited_sources": [
+        "rbi_digital_lending.pdf"
+      ],
+      "latency_ms": 4323.86,
+      "passed": true
+    },
+    {
+      "question": "Are Regulated Entities required to provide a Key Fact Statement (KFS) to the borrower before executing a digital lending contract?",
+      "expected_grounding": true,
+      "actual_grounding": true,
+      "expected_source": "rbi_digital_lending.pdf",
+      "cited_sources": [
+        "rbi_digital_lending.pdf"
+      ],
+      "latency_ms": 1132.44,
+      "passed": true
+    },
+    {
+      "question": "Must borrowers be given an explicit cooling-off or look-up period to exit digital loans?",
+      "expected_grounding": true,
+      "actual_grounding": true,
+      "expected_source": "rbi_digital_lending.pdf",
+      "cited_sources": [
+        "rbi_digital_lending.pdf"
+      ],
+      "latency_ms": 8483.89,
+      "passed": true
+    },
+    {
+      "question": "What does the KYC Master Direction require regarding Customer Due Diligence (CDD)?",
+      "expected_grounding": true,
+      "actual_grounding": false,
+      "expected_source": "rbi_kyc_directions.pdf",
+      "cited_sources": [],
+      "latency_ms": 870.23,
+      "passed": false
+    },
+    {
+      "question": "What are the responsibilities of the Board or IT Strategy Committee under RBI IT Governance guidelines?",
+      "expected_grounding": true,
+      "actual_grounding": true,
+      "expected_source": "rbi_it_governance.pdf",
+      "cited_sources": [
+        "rbi_it_governance.pdf"
+      ],
+      "latency_ms": 1825.84,
+      "passed": true
+    },
+    {
+      "question": "What is the RBI repo rate forecast for 2029 and cryptocurrency tax slab in India?",
+      "expected_grounding": false,
+      "actual_grounding": false,
+      "expected_source": null,
+      "cited_sources": [],
+      "latency_ms": 693.43,
+      "passed": true
+    },
+    {
+      "question": "What are the NASA guidelines for lunar satellite communication protocols?",
+      "expected_grounding": false,
+      "actual_grounding": false,
+      "expected_source": null,
+      "cited_sources": [],
+      "latency_ms": 1055.76,
+      "passed": true
+    }
+  ]
+}
